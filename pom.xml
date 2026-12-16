@@ -1,0 +1,4 @@
+<dependency>
+    <groupId><org class="springframework"></org></groupId>
+    <artifactId>spring-boot-starter-web</artifactId>
+</dependency>

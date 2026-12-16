@@ -1,7 +1,7 @@
 package com.example.bibliotraque.controller;
 
-import com.example.app.model.Book;
-import com.example.app.service.BookService;
+import com.example.bibliotraque.model.Book;
+import com.example.bibliotraque.service.BookService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
